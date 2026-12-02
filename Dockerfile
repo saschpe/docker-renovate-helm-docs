@@ -13,7 +13,7 @@
 ARG base=44.263.5-full
 
 FROM renovate/renovate:${base}
-LABEL maintainer="Sascha Peilicke <sascha@peilicke.de"
+LABEL maintainer="Sascha Peilicke <sascha@peilicke.de>"
 LABEL description="Renovate OCI image with pre-installed helm-docs"
 
 ARG helm_docs=1.14.2
